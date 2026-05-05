@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form th:action="@{/games/save}" method="post" th:object="${game}">
+    <input type="text" th:field="*{id}" placeholder="ID"/>
+    <input type="text" th:field="*{title}" placeholder="Title"/>
+    <input type="text" th:field="*{genre}" placeholder="Genre"/>
+    <input type="text" th:field="*{quantity}" placeholder="Quantity"/>
+<button type="submit">Submit</button>
+</form>
+</body>
+</html>

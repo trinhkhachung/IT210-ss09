@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Genre</th>
+        <th>Action</th>
+    </tr>
+    <tr th:each="g:${games}">
+        <td th:text="${g.id}"></td>
+        <td th:text="${g.title}"></td>
+        <td th:text="${g.genre}"></td>
+        <td th:text="${g.quantity}"></td>
+        <td>
+            <a th:href="@{'/games/delete/'+${g.id}}">Xóa></a>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
